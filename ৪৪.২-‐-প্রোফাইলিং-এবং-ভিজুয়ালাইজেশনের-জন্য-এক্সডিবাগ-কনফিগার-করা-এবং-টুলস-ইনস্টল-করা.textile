@@ -1,9 +1,9 @@
 ### Step 1: put this code into php.ini
-[xdebug]
+<pre><code>[xdebug]
 
 xdebug.profiler_enable_trigger=1
 xdebug.profiler_enabled=0
-xdebug.profiler_output_dir=C:\xampp\htdocs\wp\php-for-wiki\44-Profiling-using-xdebug\profiler
+xdebug.profiler_output_dir=C:\xampp\htdocs\wp\php-for-wiki\44-Profiling-using-xdebug\profiler</code></pre>
 
 
 ### Step 2: download webgrind and run from https://github.com/jokkedk/webgrind ( using php -S localhost:8081)
