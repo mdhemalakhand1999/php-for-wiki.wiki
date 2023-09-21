@@ -5,13 +5,14 @@ require "routes.php";</code></pre>
 <pre><code><?php
 require "Router.php";
 use OurApplication\Routing\Router;
-
 Router::get('/', function() {
     echo "Welcome home";
 });
 Router::get('/hello/world', function() {
     echo "Hello world";
 });</code></pre>
+
+
 ### router.php
 <pre><code><?php
 namespace OurApplication\Routing;
