@@ -1,0 +1,7 @@
+<h2>For Method detect, we need this code ( index.php ) </h2>
+<pre><code><?php
+echo "<pre>";
+print_r($_SERVER);
+echo "</pre>";</code></pre>
+<p>Here importent method is REQUEST_METHOD ( for get method name ) and REQUEST_URI ( for get request uri)</p>
+<h2>Thats it. thanks!</h2>
