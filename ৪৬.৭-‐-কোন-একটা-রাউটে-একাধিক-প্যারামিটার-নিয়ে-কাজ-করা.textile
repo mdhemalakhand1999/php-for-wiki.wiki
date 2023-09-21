@@ -1,0 +1,83 @@
+### For get parameter we can write code like this
+<pre><code>Router::get('/greet/(\w+)', function($name) {
+    echo "Hello {$name}";
+});
+Router::get('/greet/(\w+)/title/(\w+)', function($name, $title) {
+    echo "Hello {$title} {$name}";
+});</code></pre>
+<p>we can modify our get method and add this code:
+<pre><code> if($_SERVER['REQUEST_METHOD'] != 'GET') {
+            return;
+        }</code></pre>
+
+### So our final code:
+
+index.php
+<pre><code><?php
+require "routes.php";</code></pre>
+
+routes.php
+<pre><code><?php
+require "Router.php";
+use OurApplication\Routing\Router;
+
+Router::get('/', function() {
+    echo "Welcome home";
+});
+Router::get('/hello/world', function() {
+    echo "Hello world";
+});
+Router::get('/greet/(\w+)', function($name) {
+    echo "Hello {$name}";
+});
+Router::get('/greet/(\w+)/title/(\w+)', function($name, $title) {
+    echo "Hello {$title} {$name}";
+});
+Router::cleanup();</code></pre>
+
+Router.php
+<pre><code><?php
+namespace OurApplication\Routing;
+class Router {
+    private static $nomatch = true;
+    // 1. get get url from server
+    private static function getUrl() {
+        return $_SERVER['REQUEST_URI'];
+    }
+    // 3. match with pattern and get result
+    private static function getMatches($pattern) {
+        $url = self::getUrl();
+        if(preg_match($pattern, $url, $matches)) {
+            return $matches;
+        }
+        return false;
+    }
+    // 2. prepare for common pattern
+    static function get($pattern, $callback) {
+        if($_SERVER['REQUEST_METHOD'] != 'GET') {
+            return;
+        }
+        $pattern = "~^{$pattern}/?$~";
+        $params = self::getMatches($pattern);
+        // if param exists then only call callback
+        if($params) {
+            // if params exists then $nomatch will be false
+            self::$nomatch = false;
+            if(is_callable($callback)) {
+                $functionArguments = array_slice($params, 1); // get all without first param
+                $callback(...$functionArguments);
+            }
+        }
+    }
+    static function post() {
+        
+    }
+    // if nomatch true then only show this message
+    static function cleanup() {
+        if(self::$nomatch) {
+            echo "No routes are matched";
+        }
+    }
+}</code></pre>
+
+## thats all. thanks
