@@ -1,6 +1,6 @@
 ### install doctrine/dbal using composer require doctrine/dbal
 
-### server configuration
+### Database configuration
 main.php
 <pre><code><?php
 require "vendor/autoload.php";
