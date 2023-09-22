@@ -28,8 +28,12 @@ class Product
     private int|null $id = null;
     #[ORM\Column(type: 'string')]
     private string $name;
-
-    // .. (other code)
+    public function getId() {
+        return $this->id;
+    }
+    public function setName($name) {
+        $this->name = $name;
+    }
 }</code></pre>
 User.php
 <pre><code><?php
