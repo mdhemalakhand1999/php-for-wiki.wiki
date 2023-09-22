@@ -1,10 +1,9 @@
 <pre><code><?php
+// list_products.php
 use Shop\Model\Product;
 require_once "bootstrap.php";
-$newProductName = "Keybord";
-$product = new Product;
-$product->setName($newProductName);
-$entityManager->persist($product);
-$entityManager->flush();
-echo "Created Product with ID " . $product->getId() . "<br/>";
-</code></pre>
+$productRepository = $entityManager->getRepository(Product::class);
+$products = $productRepository->findAll();
+foreach ($products as $product) {
+    echo sprintf("-%s\n id: %d", $product->getName(), $product->getID());
+}</code></pre>
