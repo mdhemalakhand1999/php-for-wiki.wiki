@@ -41,6 +41,8 @@ try {
         ->setParameter(1, 'Female')
         ->setParameter(2, 4)
         ->execute();
+
+        // delete data
         $qb->delete('students')
         ->where('id = ?')
         ->setParameter(1, 8)
