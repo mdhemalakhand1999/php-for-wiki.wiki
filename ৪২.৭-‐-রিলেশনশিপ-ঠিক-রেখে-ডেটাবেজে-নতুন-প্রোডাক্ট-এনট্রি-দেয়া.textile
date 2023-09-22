@@ -1,0 +1,14 @@
+First get product id <code>$user = $entityManager->find(User::class, 1);</code>
+Now set user <code>$product->setUser($user);</code>
+<pre><code><?php
+use Shop\Model\Product;
+use Shop\Model\User;
+require_once "bootstrap.php";
+$newProductName = "Mac Pro Ultra/U2 2023";
+$product = new Product;
+$user = $entityManager->find(User::class, 1);
+$product->setName($newProductName);
+$product->setUser($user);
+$entityManager->persist($product);
+$entityManager->flush();
+echo "Created Product with ID " . $product->getId() . "<br/>";</code></pre
