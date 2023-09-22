@@ -1,4 +1,4 @@
-<code><pre><?php
+<pre><code><?php
 require "vendor/autoload.php";
 use Doctrine\DBAL\DriverManager;
 // connection database
