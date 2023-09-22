@@ -1,4 +1,4 @@
-<code><pre><?php
+<pre><code><?php
 use Shop\Model\Product;
 require_once "bootstrap.php";
 $newProductName = "Keybord";
