@@ -4,6 +4,8 @@
 <li><a href="https://github.com/mdhemalakhand1999/php-for-wiki/wiki/%E0%A7%AA%E0%A7%A7.%E0%A7%A9-%E2%80%90-%E0%A6%95%E0%A7%8B%E0%A6%AF%E0%A6%BC%E0%A7%87%E0%A6%B0%E0%A7%80-%E0%A6%B0%E0%A6%BE%E0%A6%A8-%E0%A6%95%E0%A6%B0%E0%A6%BE-%E0%A6%8F%E0%A6%AC%E0%A6%82-%E0%A6%B0%E0%A7%87%E0%A6%9C%E0%A6%BE%E0%A6%B2%E0%A7%8D%E0%A6%9F-%E0%A6%A6%E0%A7%87%E0%A6%96%E0%A6%BE%E0%A6%A8%E0%A7%8B">৪১.৩ - কোয়েরী রান করা এবং রেজাল্ট দেখানো</a></li>
 <li><a href="https://github.com/mdhemalakhand1999/php-for-wiki/wiki/%E0%A7%AA%E0%A7%A7.%E0%A7%AB-%E2%80%90-%E0%A6%A1%E0%A6%95%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A6%BF%E0%A6%A8-DBAL-%E0%A6%A6%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A7%87-%E0%A6%AC%E0%A6%BF%E0%A6%AD%E0%A6%BF%E0%A6%A8%E0%A7%8D%E0%A6%A8%E0%A6%AD%E0%A6%BE%E0%A6%AC%E0%A7%87-%E0%A6%B8%E0%A6%BF%E0%A6%82%E0%A6%97%E0%A7%87%E0%A6%B2-%E0%A6%B0%E0%A7%87%E0%A6%95%E0%A6%B0%E0%A7%8D%E0%A6%A1-%E0%A6%AB%E0%A7%87%E0%A6%9A-%E0%A6%95%E0%A6%B0%E0%A6%BE">৪১.৫ ‐ ডকট্রিন DBAL দিয়ে বিভিন্নভাবে সিংগেল রেকর্ড ফেচ করা</a></li>
 </ol>
+<li><a href="https://github.com/mdhemalakhand1999/php-for-wiki/wiki/%E0%A7%AA%E0%A7%A7.%E0%A7%AC-%E2%80%90-%E0%A6%A1%E0%A6%95%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A6%BF%E0%A6%A8-DBAL-%E0%A6%A6%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A7%87-%E0%A6%A1%E0%A7%87%E0%A6%9F%E0%A6%BE%E0%A6%AC%E0%A7%87%E0%A6%9C-%E0%A6%9F%E0%A7%87%E0%A6%AC%E0%A6%BF%E0%A6%B2%E0%A7%87-%E0%A6%B0%E0%A7%87%E0%A6%95%E0%A6%B0%E0%A7%8D%E0%A6%A1-%E0%A6%87%E0%A6%A8%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%9F-%E0%A6%95%E0%A6%B0%E0%A6%BE">৪১.৬ ‐ ডকট্রিন DBAL দিয়ে ডেটাবেজ টেবিলে রেকর্ড ইনসার্ট করা</a></li>
+</ol>
 
 <h2>৪৪ - এক্সডিবাগ দিয়ে প্রোফাইলিং </h2>
 <ol>
