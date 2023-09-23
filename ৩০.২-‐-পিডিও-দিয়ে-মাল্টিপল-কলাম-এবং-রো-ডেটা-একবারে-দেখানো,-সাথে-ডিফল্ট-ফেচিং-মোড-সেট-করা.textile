@@ -1,0 +1,48 @@
+<code><pre><?php
+try {
+    $db = new PDO('mysql:host=localhost;dbname=pdo_db', 'root', '');
+    $db->setAttribute(PDO::ATTR_ERRMODE, PDO::ERRMODE_EXCEPTION);
+
+    $query = "SELECT * FROM students WHERE class=1 AND section='A'";
+    $stmt = $db->prepare($query);
+    $stmt->execute();
+
+    // Set the default fetching mode (fetch all data rows)
+    $stmt->setFetchMode(PDO::FETCH_ASSOC);
+
+    $result = $stmt->fetchAll();
+
+    var_dump($result);
+} catch (PDOException $e) {
+    echo "Connection failed: " . $e->getMessage();
+}
+?>
+<!-- using bindParam and bindvalue -->
+<?php
+try {
+    $db = new PDO('mysql:host=localhost;dbname=pdo_db', 'root', '');
+    $db->setAttribute(PDO::ATTR_ERRMODE, PDO::ERRMODE_EXCEPTION);
+
+    // Define variables for the parameters
+    $class = 1;
+    $section = 'A';
+
+    $query = "SELECT * FROM students WHERE class = :class AND section = :section";
+    $stmt = $db->prepare($query);
+
+    // Bind values to the parameters
+    $stmt->bindParam(':class', $class, PDO::PARAM_INT);
+    $stmt->bindValue(':section', $section, PDO::PARAM_STR);
+
+    $stmt->execute();
+
+    // Set the default fetching mode (fetch all data rows)
+    $stmt->setFetchMode(PDO::FETCH_ASSOC);
+
+    $result = $stmt->fetchAll();
+
+    var_dump($result);
+} catch (PDOException $e) {
+    echo "Connection failed: " . $e->getMessage();
+}
+?></pre></code>
