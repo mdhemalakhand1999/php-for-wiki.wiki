@@ -1,0 +1,9 @@
+<pre><code><?php
+/**
+ * \b hocche word boundery
+ * [Brown|Lazy] mean er moddhe jodi brown/lazy thake tahole match koro
+ * + mean protita word check kore samne agate thako jotokkhn na boundery(\b) sesh hoy
+ */
+$text = "Word brown Lazy Brown Word Lazy Lazy here";
+preg_match('/\b[Brown|Lazy]+\b/', $text, $match);
+var_dump($match);</code></pre>
