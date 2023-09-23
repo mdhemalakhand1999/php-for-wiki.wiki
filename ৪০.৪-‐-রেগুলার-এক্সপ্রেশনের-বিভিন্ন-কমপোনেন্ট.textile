@@ -1,0 +1,14 @@
+<pre><code><?php
+$textCaseSensitive = "Hello he is new thing here for Her Some home with hem case sensitive";
+/**
+ * // eta hocche start and end
+ * H hocche word H diye start hobe
+ * eo mean H er por e othoba o thakte pare
+ * \w mean eta word hote hobe
+ * + mean jotokkhon porjonto sesh na hoy cholte thakbe
+ * () eta hocche regular expression er block
+ */
+$regularExpressionOne = preg_match('/(H[eo][\w]+)/', $textCaseSensitive, $matches);
+var_dump($matches);
+$regularExpressionTwo = preg_match('/(H[eo][\w]+)/i', $textCaseSensitive, $matches);
+var_dump($matches);</code></pre>
