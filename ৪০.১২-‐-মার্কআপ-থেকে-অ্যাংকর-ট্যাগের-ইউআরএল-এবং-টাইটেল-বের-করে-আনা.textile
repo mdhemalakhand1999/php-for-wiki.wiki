@@ -13,5 +13,5 @@ $links = <<<EOD
 <a href="https://www.google.com">Hello</a>
 <a href="https://www.google.com">Hello</a>
 EOD;
-preg_match('/<a href="(https?:\/\/[^"]+)/', $links, $matches);
-var_dump($matches);</code></pre>
+preg_match_all('/<a href="(https?:\/\/[^"]+)/', $links, $matches);
+var_dump($matches[1]);</code></pre>
