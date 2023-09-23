@@ -1,4 +1,4 @@
-<pre><code><?php
+<?php
 /**
  * \b hocche word boundery
  * [Brown|Lazy] mean er moddhe jodi brown/lazy thake tahole match koro
@@ -6,4 +6,13 @@
  */
 $text = "Word brown Lazy Brown Word Lazy Lazy here";
 preg_match('/\b[Brown|Lazy]+\b/', $text, $match);
-var_dump($match);</code></pre>
+var_dump($match);
+/**
+ * Match number
+ * \b mean word boundery
+ * [\d] mean digit
+ */
+
+ $text = "40 word has 50 number which 33 words";
+ preg_match('/\b[\d]+\b/', $text, $match);
+ var_dump($match);
