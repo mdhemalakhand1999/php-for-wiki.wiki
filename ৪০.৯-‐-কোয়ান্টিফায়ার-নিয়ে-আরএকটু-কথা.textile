@@ -1,4 +1,4 @@
-<code><pre><?php
+<pre><code><?php
 /**
  * \d mean digit
  * {3} mean max 3
