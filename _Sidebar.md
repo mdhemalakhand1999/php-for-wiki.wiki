@@ -1,3 +1,7 @@
+<h2>৯ - সেশন</h2>
+<ol>
+    <li><a href="https://github.com/mdhemalakhand1999/php-for-wiki/wiki/%E0%A7%AF-%E2%80%90-%E0%A6%B8%E0%A7%87%E0%A6%B6%E0%A6%A8">১৩ ‐ ট্রেইট</a></li>
+</ol>
 <h2> ১৩ - ট্রেইট</h2>
 <ol>
     <li><a href="https://github.com/mdhemalakhand1999/php-for-wiki/wiki/%E0%A7%A7%E0%A7%A9-%E2%80%90-%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A7%87%E0%A6%87%E0%A6%9F">১৩ ‐ ট্রেইট</a></li>
