@@ -1,0 +1,18 @@
+Create a simple session:
+session1.php
+<pre><code><?php
+session_name('myapp');
+session_start(array(
+    'cookie_lifetime' => 60
+));
+$_SESSION['name'] = 'Ruby';
+echo $_SESSION['name'];
+// session_destroy();</code></pre>
+
+Access this session from another file ( based on session_name )
+
+Session2.php
+<pre><code><?php
+session_name('myapp');
+session_start();
+echo $_SESSION['name'];</code></pre>
