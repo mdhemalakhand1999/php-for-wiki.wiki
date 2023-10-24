@@ -1,3 +1,7 @@
+<h2> ১৩ - ট্রেইট</h2>
+<ol>
+    <li><a href="https://github.com/mdhemalakhand1999/php-for-wiki/wiki/%E0%A7%A7%E0%A7%A9-%E2%80%90-%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A7%87%E0%A6%87%E0%A6%9F">১৩ ‐ ট্রেইট</a></li>
+</ol>
 <h2>৩০ - পিডিও</h2>
 <ol>
     <li><a href="https://github.com/mdhemalakhand1999/php-for-wiki/wiki/%E0%A7%A9%E0%A7%A6.%E0%A7%A7-%E2%80%90-%E0%A6%AA%E0%A6%BF%E0%A6%A1%E0%A6%BF%E0%A6%93-%E0%A6%AA%E0%A6%B0%E0%A6%BF%E0%A6%9A%E0%A6%BF%E0%A6%A4%E0%A6%BF-%E0%A6%8F%E0%A6%AC%E0%A6%82-%E0%A6%B8%E0%A6%BF%E0%A6%AE%E0%A7%8D%E0%A6%AA%E0%A6%B2-%E0%A6%A1%E0%A7%87%E0%A6%9F%E0%A6%BE-%E0%A6%AB%E0%A7%87%E0%A6%9A%E0%A6%BF%E0%A6%82">৩০.১ - পিডিও পরিচিতি এবং সিম্পল ডেটা ফেচিং</a></li>
