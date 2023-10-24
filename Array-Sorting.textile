@@ -1,0 +1,86 @@
+Here are complete example of array sorting
+<pre><code><?php
+$arr = ['f'=>'apple', 'm'=>'mango', 'y'=>'banana', 'd'=>'cow', 'e'=>'animal', 'o'=> 'oxford'];
+$numbers = [1,2,22,12,33,11,22,32,'13',5];
+/**
+ * Search if 13 found in $numbers array
+ * 
+ * @return number
+ */
+$offset = array_search(13, $numbers, true); // true is for also type check
+echo $offset; // output '' ( nothing )
+
+/**
+ * If 13 founds on $numbers array
+ * 
+ * @return void
+ */
+if(in_array(13, $numbers)) {
+    echo "13 found";
+}
+// output 13 found
+
+if(in_array(13, $numbers, true)) { // true is for also type check
+    echo "13 found";
+} else {
+    echo "Not found";
+}
+// output Not found
+
+/**
+ * A function which will check if key exists in $arr
+ * 
+ * @param $arr
+ * 
+ * @return void
+ */
+if(key_exists('m', $arr)) {
+    echo 'exists';
+}
+// output: exists
+
+/**
+ * This will sort with case sensitive
+ * 
+ * @param $case_sensitive_sort
+ * 
+ * @return null
+ */
+$case_sensitive_sort = ['apple', 'Apple', 'banana', 'Banana', 'pinapple', 'Pinapple'];
+sort($case_sensitive_sort);
+
+/**
+ * Case insensitive sort
+ * 
+ * @param case_sensitive_sort
+ * 
+ */
+sort($case_sensitive_sort, SORT_FLAG_CASE); // insensitive sort
+var_dump($case_sensitive_sort);
+
+/**
+ * Sort based on String
+ */
+sort($numbers, SORT_STRING);
+var_dump($numbers);
+
+/**
+ * Sort based on number
+ */
+sort($arr);
+
+/**
+ * Sort an associative array in ascending order, according to the value:
+ */
+asort($arr);
+
+/**
+ * Sort the elements of the $arr array in descending alphabetical order:
+ */
+rsort($arr);
+
+/**
+ * Sort by key
+ */
+ksort($arr);
+</code></pre>
