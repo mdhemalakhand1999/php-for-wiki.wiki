@@ -1,0 +1,60 @@
+We can use trait for store methods like in a box
+Example:
+<pre><code><?php
+trait NumberSeriesOne {
+    private function NumberSerisA() {
+        echo "Number series a<br/>";
+    }
+    function NumberSeriesB() {
+        $this->NumberSerisA();
+        echo "Number series b<br/>";
+    }
+ }
+trait NumberSeriesTwo {
+    use NumberSeriesOne;
+    function NumberSerisC() {
+        echo "Number series c<br/>";
+    }
+    function NumberSeriesD() {
+        $this->NumberSerisA();
+        echo "Number series d<br/>";
+    }
+}
+
+class NumberSeries {
+    use  NumberSeriesTwo;
+}
+
+$ns = new NumberSeries();
+// $ns->NumberSerisA();
+$ns->NumberSeriesB();
+$ns->NumberSeriesD();</pre></code>
+
+trait priority
+If class use a trait and override trait class, then class function will be first priority.
+But if class extends another class and then use a trait, then trait method will be first priority
+Example:
+<pre><code><?php
+trait NumberSeriesOne {
+    function NumberSeriesA() {
+        echo "Number Series A";
+        // parent::NumberSeriesA();
+    }
+    function NumberSeriesB() {
+        echo "Number Series B";
+    }
+}
+class SomeClass {
+    function NumberSeriesA() {
+        echo "Printing + Print Number Series A";   
+    }
+}
+class NumberSeries extends SomeClass {
+    use NumberSeriesOne;
+    
+}
+$ns = new NumberSeries();
+$ns->NumberSeriesA();
+
+Output: Number Series A
+</pre></code>
